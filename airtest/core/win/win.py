@@ -203,7 +203,7 @@ class Windows(Device):
             None
 
         """
-        self.keyboard.SendKeys(keyname)
+        self.keyboard.send_keys(keyname)
 
     def text(self, text, **kwargs):
         """
@@ -217,7 +217,7 @@ class Windows(Device):
             None
 
         """
-        self.keyevent(text)
+        self.keyboard.send_keys(keyname)
 
     def _fix_op_pos(self, pos):
         """Fix operation position."""
